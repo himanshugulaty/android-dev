@@ -1,0 +1,92 @@
+
+    <?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="#000000"
+android:padding="24dp">
+
+
+<TextView
+    android:id="@+id/txtNetflix"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="NETFLIX"
+    android:textColor="#E50914"
+    android:textSize="32sp"
+    android:textStyle="bold"
+    android:layout_centerHorizontal="true"
+    android:layout_marginTop="40dp" />
+
+
+<TextView
+    android:id="@+id/txtSignIn"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Sign In"
+    android:textColor="#FFFFFF"
+    android:textSize="28sp"
+    android:textStyle="bold"
+    android:layout_below="@id/txtNetflix"
+    android:layout_marginTop="60dp"
+    android:layout_centerHorizontal="true" />
+
+
+<EditText
+    android:id="@+id/edtEmail"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:layout_below="@id/txtSignIn"
+    android:layout_marginTop="40dp"
+    android:background="#333333"
+    android:padding="12dp"
+    android:textColor="#FFFFFF"
+    android:hint="Email or phone number"
+    android:textColorHint="#B3B3B3" />
+
+
+<EditText
+    android:id="@+id/edtPassword"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:layout_below="@id/edtEmail"
+    android:layout_marginTop="20dp"
+    android:background="#333333"
+    android:padding="12dp"
+    android:textColor="#FFFFFF"
+    android:hint="Password"
+    android:textColorHint="#B3B3B3"
+    android:inputType="textPassword" />
+
+
+<Button
+    android:id="@+id/btnSignIn"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:layout_below="@id/edtPassword"
+    android:layout_marginTop="40dp"
+    android:text="Sign In"
+    android:textColor="#FFFFFF"
+    android:textStyle="bold"
+    android:background="#E50914" />
+
+
+
+
+<TextView
+    android:id="@+id/txtFacebook"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_below="@+id/btnSignIn"
+    android:layout_marginTop="40dp"
+    android:layout_centerHorizontal="true"
+    android:text="Login with Facebook"
+    android:textColor="#3b5998"
+    android:textSize="16sp"
+    android:textStyle="bold" />
+
+</RelativeLayout>
+
+
+</RelativeLayout>
+
